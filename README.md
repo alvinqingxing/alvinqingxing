@@ -1,5 +1,3 @@
-![Observatory desk overlooking a terraformed Mars with books, Go, Royal Game of Ur, and a singing bowl](banner.jpg)
-
 # Hi, I'm Alvin 👋
 
 I am a Senior Web Editor & Content Strategist at [HTX (Home Team Science & Technology Agency)](https://www.htx.gov.sg/). I learned to code at [Le Wagon](https://www.lewagon.com/singapore/web-development-course/full-time) with support from the [Infocomm Media Development Authority](https://www.imda.gov.sg/) of Singapore's Tech Immersion and Placement Programme (TIPP).
