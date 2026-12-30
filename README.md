@@ -6,13 +6,15 @@ Before my career transition to technology, I was in academia. I received my M.A.
 
 ## Apps
 
-- **[Ares Atlas](https://ares-atlas.com/)** ([source](https://github.com/alvinqingxing/ares-atlas)) — An interactive 3D map of Mars's terraforming, settlements, and megastructures across Kim Stanley Robinson's Mars trilogy.
-- **[Big Two](https://big-two.org/)** ([source](https://github.com/alvinqingxing/big-two)) — Play the classic Chinese climbing card game 鋤大弟 (Chor Dai Di), also known as Big Two.
-- **[Go Dojo](https://go-dojo.org/)** ([source](https://github.com/alvinqingxing/go-dojo)) — Learn and practice 围棋 (Weiqi), also known as Go, with interactive tactical puzzles, AI matches, and post-game analysis.
-- **[Mahjong Dojo](https://mahjong-dojo.org/)** ([source](https://github.com/alvinqingxing/mahjong-dojo)) — Learn and practice Mahjong with interactive gameplay and guided training.
-- **[Royal Game of Ur](https://royal-game-ur.com/)** ([source](https://github.com/alvinqingxing/royal-game-ur)) — Learn and play the ancient Mesopotamian board game with interactive tutorials, selectable historical rulesets, and an AI opponent.
-- **[Stillness](https://mindfulnesstimer.org/)** ([source](https://github.com/alvinqingxing/stillness)) — A calm, distraction-free mindfulness and meditation timer for daily sitting practice.
-- **[Xiangqi](https://xiangqionline.net/)** ([source](https://github.com/alvinqingxing/xiangqi)) — Play 象棋 (Xiangqi), also known as Chinese chess, against an AI or in 2-player local mode, with traditional notation and FEN support.
+| App | Description | Source |
+| --- | --- | --- |
+| **[Ares Atlas](https://ares-atlas.com/)** | An interactive 3D map of Mars's terraforming, settlements, and megastructures across Kim Stanley Robinson's Mars trilogy. | [GitHub](https://github.com/alvinqingxing/ares-atlas) |
+| **[Big Two](https://big-two.org/)** | Play the classic Chinese climbing card game 鋤大弟 (Chor Dai Di), also known as Big Two. | [GitHub](https://github.com/alvinqingxing/big-two) |
+| **[Go Dojo](https://go-dojo.org/)** | Learn and practice 围棋 (Weiqi), also known as Go, with interactive tactical puzzles, AI matches, and post-game analysis. | [GitHub](https://github.com/alvinqingxing/go-dojo) |
+| **[Mahjong Dojo](https://mahjong-dojo.org/)** | Learn and practice Mahjong with interactive gameplay and guided training. | [GitHub](https://github.com/alvinqingxing/mahjong-dojo) |
+| **[Royal Game of Ur](https://royal-game-ur.com/)** | Learn and play the ancient Mesopotamian board game with interactive tutorials, selectable historical rulesets, and an AI opponent. | [GitHub](https://github.com/alvinqingxing/royal-game-ur) |
+| **[Stillness](https://mindfulnesstimer.org/)** | A calm, distraction-free mindfulness and meditation timer for daily sitting practice. | [GitHub](https://github.com/alvinqingxing/stillness) |
+| **[Xiangqi](https://xiangqionline.net/)** | Play 象棋 (Xiangqi), also known as Chinese chess, against an AI or in 2-player local mode, with traditional notation and FEN support. | [GitHub](https://github.com/alvinqingxing/xiangqi) |
 
 ## Books
 
