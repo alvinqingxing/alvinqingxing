@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Across Time and Worlds: a panoramic editorial illustration featuring a Go board, the Royal Game of Ur, a Mahjong tile, a zen ink circle, and a terraforming Mars cartographic map" width="100%">
+</p>
+
 # Hi, I'm Alvin 👋
 
 I am a Senior Web Editor & Content Strategist at [HTX (Home Team Science & Technology Agency)](https://www.htx.gov.sg/). I learned to code at [Le Wagon](https://www.lewagon.com/singapore/web-development-course/full-time) with support from the [Infocomm Media Development Authority](https://www.imda.gov.sg/) of Singapore's Tech Immersion and Placement Programme (TIPP).
