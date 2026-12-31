@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Across Time and Worlds: a panoramic editorial illustration featuring a Go board, the Royal Game of Ur, a Mahjong tile, a zen ink circle, and a terraforming Mars cartographic map" width="100%">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png">
+    <img src="assets/banner.gif" alt="Across Time and Worlds: a panoramic editorial illustration featuring a Go board, the Royal Game of Ur, a Mahjong tile, a zen ink circle, and a terraforming Mars cartographic map" width="100%">
+  </picture>
 </p>
 
 # Hi, I'm Alvin 👋
