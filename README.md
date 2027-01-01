@@ -22,6 +22,7 @@ Before my career transition to technology, I was in academia. I received my M.A.
 | **[Royal Game of Ur](https://royal-game-ur.com/)** | Learn and play the ancient Mesopotamian board game with interactive tutorials, selectable historical rulesets, and an AI opponent. | [GitHub](https://github.com/alvinqingxing/royal-game-ur) |
 | **[Stillness](https://mindfulnesstimer.org/)** | A calm, distraction-free mindfulness and meditation timer for daily sitting practice. | [GitHub](https://github.com/alvinqingxing/stillness) |
 | **[Xiangqi](https://xiangqionline.net/)** | Play 象棋 (Xiangqi), also known as Chinese chess, against an AI or in 2-player local mode, with traditional notation and FEN support. | [GitHub](https://github.com/alvinqingxing/xiangqi) |
+| **[Years of Rice and Salt](https://years-rice-salt.alvin-851.workers.dev/)** | An interactive historical atlas, reincarnation network, and reading companion for Kim Stanley Robinson's *The Years of Rice and Salt*. | [GitHub](https://github.com/alvinqingxing/years-rice-salt) |
 
 ## Books
 
